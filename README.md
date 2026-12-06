@@ -36,5 +36,3 @@ This portfolio serves as a central hub for my professional work. It is designed 
 | **Deployment** | GitHub Pages |
 
 ---
-
-## 📂 Project Structure
