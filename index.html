@@ -1,0 +1,454 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#0f172a">
+    <meta name="description"
+        content="Ajoyananda Chutia — aspiring data analyst, BCA graduate, and full-stack developer turning raw data into actionable insights.">
+    <title>Ajoyananda Chutia — Data &amp; Tech Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="page-glow page-glow--top" aria-hidden="true"></div>
+    <div class="page-glow page-glow--bottom" aria-hidden="true"></div>
+
+    <header class="site-header">
+        <nav class="nav container" aria-label="Main navigation">
+            <a class="brand" href="#home" aria-label="Ajoyananda Chutia home">
+                <img class="brand-avatar" src="logo.jpeg" alt="Ajoyananda Chutia">
+                <span class="brand-name">Ajoyananda<span> Chutia</span></span>
+            </a>
+            <div class="nav-links" id="nav-links">
+                <a href="#about">About</a>
+                <a href="#projects">Projects</a>
+                <a href="more-builds.html">More builds</a>
+                <a href="off-time.html">Off-time</a>
+                <a href="#timeline">Timeline</a>
+                <a class="nav-contact" href="#contact">Let's talk <i class="fa-solid fa-arrow-up-right-from-square"
+                        aria-hidden="true"></i></a>
+            </div>
+            <div class="nav-controls">
+                <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Toggle dark mode"
+                    aria-pressed="true" title="Switch to light mode">
+                    <i class="fa-solid fa-sun" aria-hidden="true"></i>
+                </button>
+                <button class="menu-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false"
+                    aria-controls="nav-links">
+                    <span></span><span></span>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero container" id="home">
+            <div class="hero-copy">
+                <div class="eyebrow"><span class="status-dot"></span> OPEN TO OPPORTUNITIES</div>
+                <h1>Hi, I'm<br><span class="gradient-text">Ajoyananda</span><span class="period">.</span></h1>
+                <p class="hero-role"><span class="role-prefix">I build as a</span> <span id="typed-role"
+                        aria-label="Data Analyst"></span><span class="type-cursor" aria-hidden="true">|</span></p>
+                <p class="hero-description">Turning raw data into actionable insights.<br class="desktop-break">
+                    Building useful things, one thoughtful line of code at a time.</p>
+                <div class="hero-actions">
+                    <a class="button button-primary" href="#projects">
+                        Built to make a mark <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+                    </a>
+                    <a class="button button-quiet" href="#contact">Let’s talk <i class="fa-solid fa-envelope"
+                            aria-hidden="true"></i></a>
+                </div>
+                <div class="hero-socials" aria-label="Social profiles">
+                    <a href="https://github.com/StillFixing" target="_blank" rel="noopener noreferrer"
+                        aria-label="GitHub profile"><i class="fa-brands fa-github"></i></a>
+                    <a href="https://www.linkedin.com/in/ajayananda-chutia/" target="_blank" rel="noopener noreferrer"
+                        aria-label="LinkedIn profile"><i class="fa-brands fa-linkedin-in"></i></a>
+                    <span class="social-divider"></span>
+                    <span class="social-note">Assam, India <i class="fa-solid fa-location-dot"
+                            aria-hidden="true"></i></span>
+                </div>
+                <div class="hero-console" aria-label="Developer console">
+                    <div class="console-head">
+                        <span class="console-window-dots"><i></i><i></i><i></i></span>
+                        <span class="console-path">~/portfolio</span>
+                        <span class="console-player"><i class="fa-solid fa-gamepad" aria-hidden="true"></i> PLAYER 01</span>
+                    </div>
+                    <div class="console-body">
+                        <div class="console-command"><span>$</span><code>echo "Ready to build"</code></div>
+                        <div class="console-output">Ready to build<span class="console-cursor" aria-hidden="true">_</span></div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="hero-visual" aria-label="Decorative data visualization">
+                <div class="orbit orbit-one"></div>
+                <div class="orbit orbit-two"></div>
+                <div class="data-card glass">
+                    <div class="data-card-top">
+                        <span class="window-dots"><i></i><i></i><i></i></span>
+                        <span class="mono-label">INSIGHT / 001</span>
+                        <i class="fa-solid fa-ellipsis" aria-hidden="true"></i>
+                    </div>
+                    <div class="chart-heading">
+                        <div><span class="chart-label">DATA, MADE CLEAR</span>
+                            <h2>Find the signal.</h2>
+                        </div>
+                        <span class="chart-icon"><i class="fa-solid fa-chart-line"></i></span>
+                    </div>
+                    <div class="chart">
+                        <div class="chart-y-labels"><span>100</span><span>75</span><span>50</span><span>25</span></div>
+                        <div class="chart-plot">
+                            <span class="chart-gridline line-one"></span><span
+                                class="chart-gridline line-two"></span><span
+                                class="chart-gridline line-three"></span><span class="chart-gridline line-four"></span>
+                            <svg viewBox="0 0 360 150" role="img" aria-label="An upward-trending data chart">
+                                <defs>
+                                    <linearGradient id="area-fill" x1="0" x2="0" y1="0" y2="1">
+                                        <stop offset="0%" stop-color="#38bdf8" stop-opacity=".28" />
+                                        <stop offset="100%" stop-color="#38bdf8" stop-opacity="0" />
+                                    </linearGradient>
+                                    <linearGradient id="line-fill" x1="0" x2="1">
+                                        <stop offset="0%" stop-color="#38bdf8" />
+                                        <stop offset="100%" stop-color="#a78bfa" />
+                                    </linearGradient>
+                                </defs>
+                                <path class="chart-area"
+                                    d="M0 119 C25 110 34 92 61 98 S102 105 125 76 S164 90 186 63 S225 78 244 51 S282 65 302 37 S337 45 360 17 V150 H0Z"
+                                    fill="url(#area-fill)" />
+                                <path class="chart-line"
+                                    d="M0 119 C25 110 34 92 61 98 S102 105 125 76 S164 90 186 63 S225 78 244 51 S282 65 302 37 S337 45 360 17"
+                                    fill="none" stroke="url(#line-fill)" stroke-width="3" stroke-linecap="round" />
+                                <circle cx="360" cy="17" r="5" fill="#38bdf8" stroke="#0f172a" stroke-width="3" />
+                            </svg>
+                            <div class="chart-x-labels">
+                                <span>JAN</span><span>FEB</span><span>MAR</span><span>APR</span><span>MAY</span><span>JUN</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="data-card-foot"><span><i class="fa-solid fa-circle-check"></i> Patterns
+                            identified</span><span class="mono-label">+ INSIGHT</span></div>
+                </div>
+                <div class="float-chip chip-sql"><span class="chip-icon">⌘</span><span><b>SQL</b><small>Query with
+                            purpose</small></span></div>
+                <div class="float-chip chip-python"><span class="python-icon"><i
+                            class="fa-brands fa-python"></i></span><span><b>Python</b><small>Make data
+                            useful</small></span></div>
+            </div>
+            <a class="scroll-hint" href="#about"><span>PRESS START TO EXPLORE</span><i class="fa-solid fa-arrow-down"
+                    aria-hidden="true"></i></a>
+        </section>
+
+        <section class="about section-pad" id="about">
+            <div class="container about-grid">
+                <div class="section-intro reveal">
+                    <span class="section-kicker">01 / A LITTLE ABOUT ME</span>
+                    <h2>Curiosity meets<br><span class="gradient-text">craft.</span></h2>
+                </div>
+                <div class="about-content reveal">
+                    <p class="about-lead">I’m a BCA graduate and aspiring data analyst who enjoys finding patterns in
+                        data and turning ideas into useful products.</p>
+                    <p>I like starting with the question behind a problem, then using analytical SQL or a full-stack
+                        build to shape a clear, practical solution. Seeing raw information become something useful is
+                        what keeps me curious.</p>
+                    <p>I’ve explored that through HR &amp; Employee Analytics and the CDOE BCA Academic Portal. Right
+                        now, I’m focusing on MySQL for data analysis and have paused my Python studies while I strengthen
+                        my SQL foundations.</p>
+                    <dl class="about-highlights">
+                        <div class="about-highlight">
+                            <dt>EDUCATION</dt>
+                            <dd>BCA Graduate</dd>
+                        </div>
+                        <div class="about-highlight">
+                            <dt>CAREER DIRECTION</dt>
+                            <dd>Aspiring Data Analyst</dd>
+                        </div>
+                        <div class="about-highlight">
+                            <dt>LEARNING NOW</dt>
+                            <dd>MySQL for Data Analyst</dd>
+                        </div>
+                    </dl>
+                    <div class="stack-block">
+                        <span class="stack-label">TOOLS I REACH FOR</span>
+                        <div class="tech-stack">
+                            <span>SQL</span><span>Python</span><span>HTML</span><span>CSS</span><span>JavaScript</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-stat reveal"><span class="stat-number" data-count="4">04</span><span
+                        class="stat-label">PROJECTS<br>IN THE WILD</span><span class="stat-orbit"></span></div>
+            </div>
+        </section>
+
+        <section class="projects section-pad" id="projects">
+            <div class="container">
+                <div class="section-heading reveal">
+                    <div><span class="section-kicker">02 / SELECTED WORK</span>
+                        <h2>Built to <span class="gradient-text">make a mark.</span></h2>
+                    </div>
+                    <p>Small collection. Big curiosity.<br>Each project taught me something new.</p>
+                </div>
+                <div class="project-grid">
+                    <article class="project-card reveal">
+                        <div class="project-topline"><span class="project-index">PROJECT / 01</span><span
+                                class="project-type"><i class="fa-solid fa-database"></i> DATA ANALYTICS</span></div>
+                        <div class="project-art art-analytics" aria-hidden="true">
+                            <div class="analytics-window">
+                                <div class="mini-window-head"><span>employee_insights.sql</span><span>•••</span></div>
+                                <div class="code-lines"><span><i>01</i> <b>SELECT</b> department,</span><span><i>02</i>
+                                        &nbsp; <b>AVG</b>(salary) <b>OVER</b> (</span><span><i>03</i> &nbsp; &nbsp;
+                                        <b>PARTITION BY</b> dept</span><span><i>04</i> &nbsp; ) <b>AS</b>
+                                        avg_salary</span><span><i>05</i> <b>FROM</b> employees;</span></div>
+                                <div class="mini-result"><span>DEPARTMENT</span><span>AVG
+                                        SALARY</span><span>↑</span><b>Analytics</b><b>$84,200</b><i
+                                        class="fa-solid fa-arrow-trend-up"></i></div>
+                            </div>
+                            <div class="art-glow"></div>
+                        </div>
+                        <div class="project-content">
+                            <h3>HR &amp; Employee Analytics</h3>
+                            <p>Uncovering workforce trends with advanced SQL analysis, window functions, and carefully
+                                managed transactions.</p>
+                            <div class="project-tags"><span>SQL</span><span>MySQL</span><span>Window Functions</span>
+                            </div>
+                            <a class="project-link" href="https://github.com/StillFixing/HR-Employee-Analytics"
+                                target="_blank" rel="noopener noreferrer">Explore repository <i
+                                    class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                        </div>
+                    </article>
+
+                    <article class="project-card reveal">
+                        <div class="project-topline"><span class="project-index">PROJECT / 02</span><span
+                                class="project-type"><i class="fa-solid fa-graduation-cap"></i> FULL-STACK</span></div>
+                        <div class="project-art art-portal" aria-hidden="true">
+                            <div class="portal-window">
+                                <div class="portal-sidebar"><span class="portal-logo">C<span>.</span></span><i
+                                        class="fa-solid fa-border-all active"></i><i
+                                        class="fa-regular fa-calendar"></i><i class="fa-regular fa-folder"></i><i
+                                        class="fa-regular fa-user"></i></div>
+                                <div class="portal-main">
+                                    <div class="portal-greeting">STUDENT DASHBOARD <span>● LIVE</span></div><strong>Your
+                                        next chapter<br>starts here.</strong>
+                                    <div class="portal-cards">
+                                        <div><i class="fa-solid fa-book-open"></i><b>Courses</b><small>View
+                                                materials</small></div>
+                                        <div><i class="fa-solid fa-chart-simple"></i><b>Progress</b><small>Track
+                                                results</small></div>
+                                    </div>
+                                    <div class="portal-progress"><span>SEMESTER PROGRESS</span><i><b></b></i></div>
+                                </div>
+                            </div>
+                            <div class="art-glow"></div>
+                        </div>
+                        <div class="project-content">
+                            <h3>CDOE BCA Academic Portal</h3>
+                            <p>A full-stack academic portal designed to make course resources, student progress, and
+                                campus information easier to navigate.</p>
+                            <div class="project-tags"><span>Python</span><span>Flask</span><span>HTML / CSS</span></div>
+                            <div class="project-actions">
+                                <a class="project-link" href="https://stillfixing.github.io/Project-BCA/"
+                                    target="_blank" rel="noopener noreferrer">View Live Project <i
+                                        class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a>
+                                <a class="project-link"
+                                    href="https://github.com/StillFixing/Project-BCA" target="_blank"
+                                    rel="noopener noreferrer">Explore repository <i
+                                        class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="project-card reveal">
+                        <div class="project-topline"><span class="project-index">PROJECT / 03</span><span
+                                class="project-type"><i class="fa-brands fa-android"></i> ANDROID</span></div>
+                        <div class="project-art art-paylog" aria-hidden="true">
+                            <div class="phone-frame">
+                                <div class="phone-notch"></div>
+                                <div class="phone-screen">
+                                    <div class="paylog-top"><span>PayLog</span><i class="fa-solid fa-ellipsis"></i>
+                                    </div><small>THIS MONTH</small><strong>₹ 18,450<span>.00</span></strong>
+                                    <div class="spend-chart"><i style="--bar:48%"></i><i style="--bar:72%"></i><i
+                                            style="--bar:56%"></i><i style="--bar:88%"></i><i style="--bar:62%"></i><i
+                                            style="--bar:100%"></i><i style="--bar:74%"></i></div>
+                                    <div class="expense-row"><span class="expense-icon"><i
+                                                class="fa-solid fa-bowl-food"></i></span><span><b>Food &amp;
+                                                dining</b><small>Today, 1:24 PM</small></span><strong>− ₹320</strong>
+                                    </div>
+                                    <div class="expense-row"><span class="expense-icon purple"><i
+                                                class="fa-solid fa-wand-magic-sparkles"></i></span><span><b>Smart
+                                                insight</b><small>AI spending summary</small></span><i
+                                            class="fa-solid fa-chevron-right"></i></div>
+                                </div>
+                            </div>
+                            <div class="art-glow"></div>
+                        </div>
+                        <div class="project-content">
+                            <h3>PayLog</h3>
+                            <p>A sleek Android expense tracker built with <strong>Kotlin</strong>. Features daily
+                                expense logging, budget management, and transaction history. Built using an
+                                AI-assisted workflow for rapid, efficient development.</p>
+                            <div class="project-tags"><span>Kotlin</span><span>Android</span><span>AI-assisted</span>
+                            </div>
+                            <a class="project-link" href="https://github.com/StillFixing/PayLog" target="_blank"
+                                rel="noopener noreferrer">Explore repository <i
+                                    class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                        </div>
+                    </article>
+
+                    <article class="project-card project-card--mobile-extra reveal">
+                        <div class="project-topline"><span class="project-index">PROJECT / 04</span><span
+                                class="project-type"><i class="fa-solid fa-utensils"></i> FOOD ORDERING</span></div>
+                        <div class="project-art art-food" aria-hidden="true">
+                            <div class="food-preview-card">
+                                <div class="food-preview-brand"><span><i class="fa-solid fa-pizza-slice"></i></span>
+                                    Foody-Moody</div>
+                                <span class="food-preview-tagline">Good food. Easy ordering.</span>
+                                <div class="food-preview-categories">
+                                    <span><i class="fa-solid fa-mug-hot"></i> Breakfast</span>
+                                    <span><i class="fa-solid fa-burger"></i> Street food</span>
+                                    <span><i class="fa-solid fa-leaf"></i> Healthy</span>
+                                </div>
+                            </div>
+                            <div class="art-glow"></div>
+                        </div>
+                        <div class="project-content">
+                            <h3>Foody-Moody</h3>
+                            <p>A responsive food-ordering website for browsing meal categories and managing selections
+                                in an interactive cart.</p>
+                            <div class="project-tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+                            <div class="project-actions">
+                                <a class="project-link"
+                                    href="https://stillfixing.github.io/Foody-Moody---University-Minor-Project/"
+                                    target="_blank" rel="noopener noreferrer">View live project <i
+                                        class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a>
+                                <a class="project-link"
+                                    href="https://github.com/StillFixing/Foody-Moody---University-Minor-Project"
+                                    target="_blank" rel="noopener noreferrer">Explore repository <i
+                                        class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+                <a class="projects-footnote reveal" href="more-builds.html"><span class="status-dot"></span> MORE
+                    PROJECTS <span class="footnote-line"></span><i class="fa-solid fa-arrow-right"
+                        aria-hidden="true"></i></a>
+            </div>
+        </section>
+
+        <section class="timeline-section section-pad" id="timeline">
+            <div class="container timeline-layout">
+                <div class="timeline-heading reveal"><span class="section-kicker">03 / THE JOURNEY</span>
+                    <h2>Learning by<br><span class="gradient-text">building.</span></h2>
+                    <p>Every milestone starts with a question and a willingness to figure it out.</p>
+                    <div class="timeline-decoration"><span>ALWAYS IN BETA</span><i
+                            class="fa-solid fa-arrow-down-long"></i></div>
+                </div>
+                <div class="timeline">
+                    <article class="timeline-item reveal"><span class="timeline-dot"></span>
+                        <div class="timeline-meta"><span>FOUNDATIONS</span><span>01</span></div>
+                        <h3>Built a foundation in tech</h3>
+                        <p>Graduated with a Bachelor of Computer Applications and a broad curiosity for what software
+                            can do.</p><span class="timeline-chip"><i class="fa-solid fa-graduation-cap"></i> BCA
+                            GRADUATE</span>
+                    </article>
+                    <article class="timeline-item reveal"><span class="timeline-dot"></span>
+                        <div class="timeline-meta"><span>DATA THINKING</span><span>02</span></div>
+                        <h3>Started building SQL foundations</h3>
+                        <p>Explored querying and relational data while beginning my MySQL learning journey.</p>
+                        <span class="timeline-chip"><i class="fa-solid fa-database"></i> SQL / MYSQL</span>
+                    </article>
+                    <article class="timeline-item reveal"><span class="timeline-dot"></span>
+                        <div class="timeline-meta"><span>MYSQL PROJECT</span><span>03</span></div>
+                        <h3>Built HR &amp; Employee Analytics</h3>
+                        <p>Used MySQL, window functions, and careful transaction handling to uncover workforce trends.</p>
+                        <span class="timeline-chip"><i class="fa-solid fa-chart-line"></i> DATA ANALYTICS</span>
+                    </article>
+                    <article class="timeline-item reveal"><span class="timeline-dot"></span>
+                        <div class="timeline-meta"><span>FULL-STACK BUILD</span><span>04</span></div>
+                        <h3>Created the BCA portal</h3>
+                        <p>Put Python and Flask into practice to build a full-stack academic portal around real student
+                            needs.</p><span class="timeline-chip"><i class="fa-solid fa-code"></i> PYTHON / FLASK</span>
+                    </article>
+                    <article class="timeline-item reveal"><span class="timeline-dot"></span>
+                        <div class="timeline-meta"><span>FOOD ORDERING</span><span>05</span></div>
+                        <h3>Built Foody-Moody</h3>
+                        <p>Created a responsive food-ordering website for browsing meals and managing an interactive
+                            cart.</p>
+                        <span class="timeline-chip"><i class="fa-solid fa-utensils"></i> HTML / CSS / JAVASCRIPT</span>
+                    </article>
+                    <article class="timeline-item timeline-paused reveal"><span class="timeline-dot"><i
+                                class="fa-solid fa-pause" aria-hidden="true"></i></span>
+                        <div class="timeline-meta"><span>PYTHON / PAUSED</span><span>06</span></div>
+                        <h3>Paused my Python learning</h3>
+                        <p>Putting Python studies on hold for now while I focus on strengthening my MySQL skills.</p>
+                        <span class="timeline-chip"><i class="fa-solid fa-pause"></i> LEARNING PAUSED</span>
+                    </article>
+                    <article class="timeline-item timeline-current reveal"><span class="timeline-dot"></span>
+                        <div class="timeline-meta"><span>RIGHT NOW</span><span>07</span></div>
+                        <h3>Learning MySQL for data analysis</h3>
+                        <p>Building my skills with MySQL and learning to turn data into clear, useful insights.</p>
+                        <span class="timeline-chip"><i class="fa-solid fa-database"></i> CURRENT FOCUS / MYSQL</span>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="contact-section section-pad" id="contact">
+            <div class="container">
+                <div class="contact-card reveal">
+                    <div class="contact-copy">
+                        <span class="section-kicker">04 / YOUR TURN</span>
+                        <h2>Let’s build<br><span class="gradient-text">something useful.</span></h2>
+                        <p>Have an idea or a question about data and technology? Reach out and let’s start a conversation.</p>
+                    </div>
+                    <div class="contact-actions">
+                        <a class="button button-primary" href="mailto:ajayanandaofficial@gmail.com">
+                            <i class="fa-solid fa-envelope" aria-hidden="true"></i> Email me
+                        </a>
+                        <nav class="contact-socials" aria-label="Find me online">
+                            <a href="https://www.linkedin.com/in/ajayananda-chutia/" target="_blank"
+                                rel="noopener noreferrer"><i class="fa-brands fa-linkedin-in"
+                                    aria-hidden="true"></i> LinkedIn <i
+                                    class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a>
+                            <a href="https://github.com/StillFixing" target="_blank"
+                                rel="noopener noreferrer"><i class="fa-brands fa-github" aria-hidden="true"></i> GitHub
+                                <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a>
+                            <a href="https://www.instagram.com/_ajayananda_/" target="_blank"
+                                rel="noopener noreferrer"><i class="fa-brands fa-instagram"
+                                    aria-hidden="true"></i> Instagram <i
+                                    class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a>
+                        </nav>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-inner">
+            <a class="footer-signature-link" href="#home" aria-label="Ajoyananda Chutia home">
+                <svg class="footer-signature" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 200"
+                    preserveAspectRatio="none" role="img" aria-labelledby="footer-signature-title">
+                    <title id="footer-signature-title">Ajoyananda Chutia</title>
+                    <text x="50%" y="50%" text-anchor="middle" class="footer-signature-text">Ajoyananda Chutia</text>
+                    <path class="footer-signature-flourish" d="M 120 130 Q 250 170 450 120 T 520 110" />
+                </svg>
+            </a>
+            <a class="back-top" href="#home" aria-label="Back to top" title="Back to top">
+                <span aria-hidden="true">&gt;_ top</span>
+            </a>
+        </div>
+    </footer>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
+    <script src="https://cdn.jsdelivr.net/npm/typed.js@2.1.0/dist/typed.umd.js" defer></script>
+    <script src="script.js" defer></script>
+</body>
+
+</html>
