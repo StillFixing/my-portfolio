@@ -132,6 +132,24 @@ document.addEventListener("DOMContentLoaded", () => {
   }
 
   const prefersReducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  const footer = document.querySelector(".footer");
+  const footerSignature = document.querySelector(".footer-signature");
+
+  if (footer && footerSignature) {
+    if ("IntersectionObserver" in window) {
+      const footerObserver = new IntersectionObserver((entries, observer) => {
+        if (entries.some((entry) => entry.isIntersecting)) {
+          footerSignature.classList.add("is-writing");
+          observer.unobserve(footer);
+        }
+      }, { threshold: 0.1 });
+
+      footerObserver.observe(footer);
+    } else {
+      footerSignature.classList.add("is-writing");
+    }
+  }
+
   const typedTarget = document.getElementById("typed-role");
 
   if (!prefersReducedMotion && window.Typed && typedTarget) {
@@ -190,7 +208,7 @@ document.addEventListener("DOMContentLoaded", () => {
       );
     }
 
-    gsap.utils.toArray(".reveal").forEach((element) => {
+    gsap.utils.toArray(".reveal:not(.project-card)").forEach((element) => {
       gsap.fromTo(element,
         { opacity: 0, y: 24 },
         {
@@ -202,7 +220,52 @@ document.addEventListener("DOMContentLoaded", () => {
           clearProps: "transform",
           scrollTrigger: {
             trigger: element,
-            start: "top 88%",
+            start: element.classList.contains("build-case-card") ? "top 95%" : "top 88%",
+            once: true,
+          },
+        }
+      );
+    });
+
+    gsap.utils.toArray(".project-card.reveal").forEach((card, index) => {
+      const turnDirection = index % 2 === 0 ? -1 : 1;
+
+      gsap.fromTo(card,
+        { opacity: 0, y: 28, rotationY: turnDirection * 8, rotationX: 3 },
+        {
+          opacity: 1,
+          y: 0,
+          rotationY: 0,
+          rotationX: 0,
+          duration: 0.9,
+          delay: index * 0.1,
+          ease: "power2.out",
+          immediateRender: false,
+          clearProps: "transform",
+          scrollTrigger: {
+            trigger: card,
+            start: "top 95%",
+            once: true,
+          },
+        }
+      );
+    });
+
+    gsap.utils.toArray(".build-case-card").forEach((card, index) => {
+      const pageTurn = card.querySelector(".build-page-turn");
+      if (!pageTurn) return;
+
+      const direction = index % 2 === 0 ? -1 : 1;
+      gsap.fromTo(pageTurn,
+        { scaleX: 1, rotationY: direction * 3 },
+        {
+          scaleX: 0,
+          rotationY: 0,
+          duration: 1.1,
+          ease: "power2.inOut",
+          scrollTrigger: {
+            trigger: card,
+            start: "top 95%",
             once: true,
           },
         }
