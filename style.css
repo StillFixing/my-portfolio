@@ -2233,6 +2233,7 @@ a {
   font-size: 65px;
   font-style: italic;
   animation: footer-signature-write 3.5s ease-in-out forwards;
+  animation-play-state: paused;
 }
 
 .footer-signature-flourish {
@@ -2244,6 +2245,12 @@ a {
   stroke-dasharray: 600;
   stroke-dashoffset: 600;
   animation: footer-signature-write 2s ease-in-out 2.5s forwards;
+  animation-play-state: paused;
+}
+
+.footer-signature.is-writing .footer-signature-text,
+.footer-signature.is-writing .footer-signature-flourish {
+  animation-play-state: running;
 }
 
 @keyframes footer-signature-write {
@@ -3668,6 +3675,24 @@ html[data-theme="light"] .back-top {
     var(--bg-soft);
 }
 
+.build-case-card:nth-of-type(even) .build-page-turn {
+  transform-origin: left center;
+}
+
+.build-page-turn {
+  position: absolute;
+  z-index: 2;
+  inset: 0;
+  pointer-events: none;
+  transform: scaleX(0);
+  transform-origin: right center;
+  backface-visibility: hidden;
+  will-change: transform;
+  background:
+    linear-gradient(110deg, rgba(56, 189, 248, .06), var(--bg-soft) 58%, rgba(129, 140, 248, .18));
+  box-shadow: inset -12px 0 20px rgba(0, 0, 0, .12);
+}
+
 .build-preview-window {
   width: min(100%, 620px);
   overflow: hidden;
@@ -4142,7 +4167,7 @@ html[data-theme="light"] .back-top {
 
   .build-preview-iframe {
     width: 333.333%;
-    height: 800px;
+     height: 800px;
     transform: scale(.3) translateX(-50%);
   }
 }
